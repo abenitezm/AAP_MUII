@@ -53,6 +53,7 @@ bash scripts/run_experiments.sh
 Las grabaciones no se incluyen en el repositorio: sí se incluye
 `archive/metadata.csv` con el listado exacto de ficheros. Para reproducir el
 proyecto, coloca los mp3 en `archive/mp3/` manteniendo los nombres del CSV.
+[Birdsongs from Europe (Kaggle)](https://www.kaggle.com/datasets/monogenea/birdsongs-from-europe)
 
 ## Para qué sirve cada archivo
 
